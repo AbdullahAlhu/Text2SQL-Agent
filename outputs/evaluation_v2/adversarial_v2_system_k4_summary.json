@@ -1,0 +1,18 @@
+{
+  "created_at_utc": "2026-12-08T10:47:08.847997+00:00",
+  "split": "adversarial",
+  "tag": "v2_system_k4",
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": "models/phase04_qlora_v2/final_adapter",
+  "mode": "system",
+  "beams": 4,
+  "examples": 10,
+  "elapsed_seconds": 11.5,
+  "mean_latency_seconds": 1.153,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "statuses": {
+    "refused": 6,
+    "no_valid_sql": 3,
+    "ok": 1
+  }
+}

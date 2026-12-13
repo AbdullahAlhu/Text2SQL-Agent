@@ -1,0 +1,58 @@
+{
+  "database": "hr_demo.sqlite",
+  "purpose": "Synthetic HR database for Text-to-SQL development; contains no real personnel data.",
+  "relationships": [
+    "employees.department_id -> departments.department_id",
+    "employees.manager_id -> employees.employee_id",
+    "projects.department_id -> departments.department_id",
+    "employee_projects.employee_id -> employees.employee_id",
+    "employee_projects.project_id -> projects.project_id"
+  ],
+  "tables": {
+    "departments": {
+      "description_en": "Organization departments and their locations.",
+      "description_ar": "الإدارات ومواقعها.",
+      "columns": {
+        "department_id": "Unique department identifier",
+        "department_name": "Department name",
+        "location": "Office city"
+      }
+    },
+    "employees": {
+      "description_en": "Synthetic employee records, reporting lines, job titles, hire dates, and salaries.",
+      "description_ar": "سجلات موظفين افتراضية تشمل الإدارة والمسمى وتاريخ التوظيف والراتب والمدير المباشر.",
+      "columns": {
+        "employee_id": "Unique employee identifier",
+        "first_name": "Given name",
+        "last_name": "Family name",
+        "email": "Synthetic email address",
+        "department_id": "Employee department",
+        "job_title": "Job title",
+        "hire_date": "Employment start date (ISO YYYY-MM-DD)",
+        "salary": "Monthly salary in SAR",
+        "manager_id": "Employee identifier of direct manager; NULL for department heads"
+      }
+    },
+    "projects": {
+      "description_en": "Projects owned by departments, including start dates and budgets.",
+      "description_ar": "المشاريع التابعة للإدارات مع تاريخ البداية والميزانية.",
+      "columns": {
+        "project_id": "Unique project identifier",
+        "project_name": "Project name",
+        "department_id": "Owning department",
+        "start_date": "Project start date (ISO YYYY-MM-DD)",
+        "budget": "Project budget in SAR"
+      }
+    },
+    "employee_projects": {
+      "description_en": "Many-to-many employee assignments to projects.",
+      "description_ar": "إسناد الموظفين إلى المشاريع مع الدور والساعات المخصصة.",
+      "columns": {
+        "employee_id": "Assigned employee",
+        "project_id": "Assigned project",
+        "assigned_role": "Role on the project",
+        "assigned_hours": "Allocated hours"
+      }
+    }
+  }
+}

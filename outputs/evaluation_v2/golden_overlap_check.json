@@ -1,0 +1,26 @@
+{
+  "sql_create_context_train": {
+    "rows": 62829,
+    "same_question_as_golden": 0,
+    "same_sql_as_golden": 0,
+    "mentions_hr_tables": 53
+  },
+  "sql_create_context_validation": {
+    "rows": 7747,
+    "same_question_as_golden": 0,
+    "same_sql_as_golden": 0,
+    "mentions_hr_tables": 4
+  },
+  "synthetic_train": {
+    "rows": 2740,
+    "same_question_as_golden": 0,
+    "same_sql_as_golden": 0,
+    "mentions_hr_tables": 0
+  },
+  "synthetic_validation": {
+    "rows": 251,
+    "same_question_as_golden": 0,
+    "same_sql_as_golden": 0,
+    "mentions_hr_tables": 0
+  }
+}

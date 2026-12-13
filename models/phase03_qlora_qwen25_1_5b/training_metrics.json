@@ -1,0 +1,20 @@
+{
+  "train_runtime": 2247.2784,
+  "train_samples_per_second": 2.15,
+  "train_steps_per_second": 0.269,
+  "total_flos": 4.89985500583465e+16,
+  "train_loss": 0.6091063433135582,
+  "epoch": 1.0,
+  "final_eval": {
+    "eval_loss": 0.653042197227478,
+    "eval_entropy": 0.5554849622421898,
+    "eval_mean_token_accuracy": 0.8578402952989563,
+    "eval_num_tokens": 478502.0
+  },
+  "completed_at_utc": "2026-12-04T14:10:59.243636+00:00",
+  "final_adapter": "/content/drive/MyDrive/NLP_Text_to_SQL_Project/models/phase03_qlora_qwen25_1_5b/final_adapter",
+  "checkpoint_dir": "/content/drive/MyDrive/NLP_Text_to_SQL_Project/models/phase03_qlora_qwen25_1_5b/checkpoints",
+  "train_examples": 62829,
+  "validation_examples_evaluated": 512,
+  "golden_test_touched": false
+}

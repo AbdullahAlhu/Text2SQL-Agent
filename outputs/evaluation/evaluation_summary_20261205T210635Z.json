@@ -1,0 +1,40 @@
+{
+  "created_at_utc": "2026-12-05T21:06:35.973575+00:00",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": "/content/drive/MyDrive/NLP_Text_to_SQL_Project/models/phase03_qlora_qwen25_1_5b/final_adapter",
+  "evaluation_mode": "base_model_plus_adapter",
+  "runtime_gpu": "Tesla T4",
+  "validation": {
+    "split": "validation",
+    "examples": 7747,
+    "valid_sql": 7728,
+    "valid_sql_rate": 0.9975474377178263,
+    "exact_match": 5462,
+    "exact_match_rate": 0.7050471150122628,
+    "languages": {
+      "unspecified": 7747
+    }
+  },
+  "golden": {
+    "split": "golden",
+    "examples": 100,
+    "valid_sql": 99,
+    "valid_sql_rate": 0.99,
+    "exact_match": 0,
+    "exact_match_rate": 0.0,
+    "languages": {
+      "en": 50,
+      "ar": 50
+    },
+    "execution_attempts": 100,
+    "execution_matches": 13,
+    "execution_accuracy": 0.13,
+    "execution_errors": 87
+  },
+  "elapsed_seconds": 8144.02,
+  "golden_set_policy": "held out from adapter training; evaluated only after adapter training",
+  "limitations": [
+    "Execution accuracy applies only to golden examples with stored expected results.",
+    "SQL exact match is strict after SQLite-dialect formatting; semantically equivalent SQL may differ."
+  ]
+}

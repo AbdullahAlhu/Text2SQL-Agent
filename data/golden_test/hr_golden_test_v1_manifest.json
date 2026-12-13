@@ -1,0 +1,18 @@
+{
+  "name": "HR Demo Bilingual Golden Test",
+  "version": "1.0",
+  "count": 100,
+  "intents": 50,
+  "languages": {
+    "en": 50,
+    "ar": 50
+  },
+  "database": "/content/drive/MyDrive/NLP_Text_to_SQL_Project/databases/hr_demo.sqlite",
+  "all_queries_executed": true,
+  "only_select_queries": true,
+  "held_out_from_training": true,
+  "review_status": "project_owner_approved_for_held_out_evaluation",
+  "jsonl_path": "/content/drive/MyDrive/NLP_Text_to_SQL_Project/data/golden_test/hr_golden_test_v1.jsonl",
+  "approved_on": "2026-12-03",
+  "approval_scope": "Accepted by the project owner for held-out evaluation. SQL was executed against the demo SQLite database; no independent domain-expert review is claimed."
+}

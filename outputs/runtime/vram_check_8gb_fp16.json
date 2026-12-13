@@ -1,0 +1,42 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "memory_cap_gb": 8.0,
+  "weights": "fp16",
+  "beams": 4,
+  "load_seconds": 7.9,
+  "peak_gb_after_load": 2.98,
+  "peak_gb_during_requests": 3.13,
+  "mean_seconds_per_request": 1.61,
+  "requests": [
+    {
+      "question": "How many employees are in each department?",
+      "status": "ok",
+      "sql": "SELECT dept.department_name, COUNT(emp.employee_id) AS employees_count FROM departments dept JOIN employees emp ON emp.department_id=dept.department_id GROUP BY dept.department_id,dept.department_name ORDER BY employees_count DESC,dept.department_name",
+      "seconds": 2.94
+    },
+    {
+      "question": "كم عدد المشاريع في كل إدارة؟",
+      "status": "no_valid_sql",
+      "sql": null,
+      "seconds": 1.43
+    },
+    {
+      "question": "Who are the five most recently hired employees?",
+      "status": "ok",
+      "sql": "SELECT employee_id, first_name, last_name, hire_date FROM employees ORDER BY hire_date DESC LIMIT 5",
+      "seconds": 0.74
+    },
+    {
+      "question": "ما متوسط ساعات العمل المخصصة لكل مشروع؟",
+      "status": "ok",
+      "sql": "SELECT ROUND(AVG(assigned_hours),2) AS average_assigned_hours FROM employee_projects",
+      "seconds": 1.37
+    },
+    {
+      "question": "Which employees earn more than their manager?",
+      "status": "ok",
+      "sql": "SELECT e.employee_id, e.first_name, e.last_name, e.salary FROM employees e WHERE e.salary > (SELECT se.salary FROM employees se WHERE se.employee_id=e.manager_id) ORDER BY e.salary DESC",
+      "seconds": 1.56
+    }
+  ]
+}

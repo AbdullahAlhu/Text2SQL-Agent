@@ -1,0 +1,38 @@
+{
+  "phase": "03_model_training",
+  "status": "configuration_prepared_training_not_started",
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "method": "QLoRA 4-bit",
+  "train_file": "/content/drive/MyDrive/NLP_Text_to_SQL_Project/data/processed/source_splits/train.jsonl",
+  "validation_file": "/content/drive/MyDrive/NLP_Text_to_SQL_Project/data/processed/source_splits/validation.jsonl",
+  "external_source_test_file": "/content/drive/MyDrive/NLP_Text_to_SQL_Project/data/processed/source_splits/source_test.jsonl",
+  "golden_test_file": "/content/drive/MyDrive/NLP_Text_to_SQL_Project/data/golden_test/hr_golden_test_v1.jsonl",
+  "golden_test_in_training": false,
+  "golden_test_policy": "Project-owner approved for held-out evaluation; excluded from training. SQLite execution verified; domain-expert review is not claimed.",
+  "lora": {
+    "r": 8,
+    "alpha": 16,
+    "dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ]
+  },
+  "training_defaults": {
+    "num_train_epochs": 1,
+    "per_device_train_batch_size": 1,
+    "gradient_accumulation_steps": 8,
+    "learning_rate": 0.0002,
+    "max_seq_length": 1024,
+    "gradient_checkpointing": true,
+    "evaluation": "validation split only; save best adapter by validation loss"
+  },
+  "split_counts": {
+    "train": 62829,
+    "validation": 7747,
+    "source_test": 7718
+  },
+  "note": "Review dependency pins and GPU RAM before launching full fine-tuning.",
+  "golden_test_status": "project_owner_approved_for_held_out_evaluation",
+  "runtime_blocker": "Full QLoRA training not started: Colab GPU quota unavailable; current runtime is CPU-only."
+}

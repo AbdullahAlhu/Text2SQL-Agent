@@ -1,0 +1,218 @@
+{
+  "base": {
+    "examples": 100,
+    "strict_execution_accuracy": 0.29,
+    "tolerant_execution_accuracy": 0.53,
+    "executable_rate": 0.85,
+    "by_language": {
+      "en": {
+        "n": 50,
+        "strict": 16,
+        "tolerant": 32,
+        "executed": 43
+      },
+      "ar": {
+        "n": 50,
+        "strict": 13,
+        "tolerant": 21,
+        "executed": 42
+      }
+    },
+    "labels": {
+      "correct": 29,
+      "column_choice_only": 24,
+      "wrong_logic": 21,
+      "unnecessary_join": 10,
+      "hallucinated_or_misattributed_column": 9,
+      "non_sqlite_function": 4,
+      "hallucinated_table": 1,
+      "arabic_literal_not_mapped": 1,
+      "invalid_sql": 1
+    }
+  },
+  "full_system": {
+    "examples": 100,
+    "strict_execution_accuracy": 0.87,
+    "tolerant_execution_accuracy": 0.93,
+    "executable_rate": 0.97,
+    "by_language": {
+      "en": {
+        "n": 50,
+        "strict": 44,
+        "tolerant": 46,
+        "executed": 49
+      },
+      "ar": {
+        "n": 50,
+        "strict": 43,
+        "tolerant": 47,
+        "executed": 48
+      }
+    },
+    "labels": {
+      "correct": 87,
+      "column_choice_only": 6,
+      "wrong_logic": 3,
+      "hallucinated_or_misattributed_column": 2,
+      "unnecessary_join": 1,
+      "execution_error": 1
+    }
+  },
+  "paired_strict": {
+    "base=ok / full_system=ok": 29,
+    "base=x / full_system=ok": 58,
+    "base=x / full_system=x": 13
+  },
+  "by_category_strict": {
+    "aggregate_join": {
+      "n": 4,
+      "base": 0,
+      "full_system": 2
+    },
+    "aggregation": {
+      "n": 12,
+      "base": 9,
+      "full_system": 11
+    },
+    "correlated_subquery": {
+      "n": 2,
+      "base": 0,
+      "full_system": 2
+    },
+    "count": {
+      "n": 4,
+      "base": 4,
+      "full_system": 4
+    },
+    "date_aggregation": {
+      "n": 2,
+      "base": 0,
+      "full_system": 2
+    },
+    "date_filter": {
+      "n": 6,
+      "base": 2,
+      "full_system": 6
+    },
+    "date_group_by": {
+      "n": 2,
+      "base": 0,
+      "full_system": 2
+    },
+    "distinct_count": {
+      "n": 2,
+      "base": 2,
+      "full_system": 2
+    },
+    "filter": {
+      "n": 2,
+      "base": 0,
+      "full_system": 0
+    },
+    "filter_sort": {
+      "n": 4,
+      "base": 0,
+      "full_system": 4
+    },
+    "group_by": {
+      "n": 2,
+      "base": 1,
+      "full_system": 2
+    },
+    "group_by_join": {
+      "n": 4,
+      "base": 1,
+      "full_system": 4
+    },
+    "having": {
+      "n": 4,
+      "base": 0,
+      "full_system": 4
+    },
+    "join_filter": {
+      "n": 4,
+      "base": 1,
+      "full_system": 1
+    },
+    "join_sort": {
+      "n": 2,
+      "base": 0,
+      "full_system": 2
+    },
+    "left_join_null": {
+      "n": 4,
+      "base": 3,
+      "full_system": 4
+    },
+    "left_self_join": {
+      "n": 2,
+      "base": 0,
+      "full_system": 2
+    },
+    "multi_join": {
+      "n": 2,
+      "base": 0,
+      "full_system": 1
+    },
+    "not_exists": {
+      "n": 2,
+      "base": 2,
+      "full_system": 2
+    },
+    "not_in_join": {
+      "n": 2,
+      "base": 0,
+      "full_system": 0
+    },
+    "null_check": {
+      "n": 2,
+      "base": 0,
+      "full_system": 2
+    },
+    "range_filter": {
+      "n": 2,
+      "base": 0,
+      "full_system": 2
+    },
+    "self_join": {
+      "n": 2,
+      "base": 0,
+      "full_system": 2
+    },
+    "self_join_filter": {
+      "n": 2,
+      "base": 2,
+      "full_system": 2
+    },
+    "self_join_group": {
+      "n": 2,
+      "base": 0,
+      "full_system": 2
+    },
+    "sorting": {
+      "n": 4,
+      "base": 2,
+      "full_system": 4
+    },
+    "string_concat": {
+      "n": 2,
+      "base": 0,
+      "full_system": 2
+    },
+    "string_filter": {
+      "n": 6,
+      "base": 0,
+      "full_system": 5
+    },
+    "top_aggregate": {
+      "n": 2,
+      "base": 0,
+      "full_system": 1
+    },
+    "top_n": {
+      "n": 8,
+      "base": 0,
+      "full_system": 8
+    }
+  }
+}

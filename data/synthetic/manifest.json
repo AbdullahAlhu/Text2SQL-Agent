@@ -1,0 +1,48 @@
+{
+  "generator": "build_synthetic_dataset.py",
+  "seed": 20261208,
+  "templates": 47,
+  "domains": {
+    "university": {
+      "split": "train",
+      "examples": 400
+    },
+    "hospital": {
+      "split": "train",
+      "examples": 401
+    },
+    "retail": {
+      "split": "train",
+      "examples": 393
+    },
+    "library": {
+      "split": "train",
+      "examples": 369
+    },
+    "sports": {
+      "split": "train",
+      "examples": 380
+    },
+    "airline": {
+      "split": "train",
+      "examples": 395
+    },
+    "restaurant": {
+      "split": "train",
+      "examples": 402
+    },
+    "logistics": {
+      "split": "validation",
+      "examples": 129
+    },
+    "film": {
+      "split": "validation",
+      "examples": 122
+    }
+  },
+  "train_examples": 2740,
+  "validation_examples": 251,
+  "hr_schema_used": false,
+  "golden_used": false,
+  "validation_policy": "validation domains (logistics, film) are absent from training"
+}

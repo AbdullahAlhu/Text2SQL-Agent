@@ -1,0 +1,28 @@
+{
+  "dataset_id": "b-mc2/sql-create-context",
+  "license": "CC-BY-4.0 (verify attribution terms when publishing)",
+  "downloaded_at_utc": "2026-12-03T01:04:20.705734+00:00",
+  "raw_examples": 78577,
+  "exact_duplicates_removed_from_splits": 3,
+  "ambiguous_prompt_rows_held_for_review": 2,
+  "sql_parser_rows_held_for_review": 278,
+  "split_counts": {
+    "train": 62829,
+    "validation": 7747,
+    "source_test": 7718
+  },
+  "split_method": "deterministic SHA-256 bucket on normalized question + schema; 80/10/10",
+  "golden_test": {
+    "examples": 100,
+    "english": 50,
+    "arabic": 50,
+    "status": "project-owner approved; SQLite-executed; held out from training; no independent domain-expert review claimed",
+    "path": "/content/drive/MyDrive/NLP_Text_to_SQL_Project/data/golden_test/hr_golden_test_v1.jsonl",
+    "excluded_from_training": true
+  },
+  "phase03_training": {
+    "status": "not_started",
+    "blocker": "Colab GPU quota unavailable; CPU-only runtime",
+    "training_plan": "/content/drive/MyDrive/NLP_Text_to_SQL_Project/configs/phase03_training_plan.json"
+  }
+}

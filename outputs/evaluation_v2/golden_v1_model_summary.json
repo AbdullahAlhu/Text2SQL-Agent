@@ -1,0 +1,38 @@
+{
+  "created_at_utc": "2026-12-08T10:42:11.550404+00:00",
+  "split": "golden",
+  "tag": "v1_model",
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": "models/phase03_qlora_qwen25_1_5b/final_adapter",
+  "mode": "model",
+  "beams": 1,
+  "examples": 100,
+  "elapsed_seconds": 21.5,
+  "mean_latency_seconds": 0.214,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "strict_execution_accuracy": 0.12,
+  "tolerant_execution_accuracy": 0.22,
+  "executable_rate": 0.58,
+  "labels": {
+    "hallucinated_or_misattributed_column": 32,
+    "unnecessary_join": 26,
+    "correct": 12,
+    "column_choice_only": 10,
+    "wrong_logic": 10,
+    "non_sqlite_function": 4,
+    "hallucinated_table": 4,
+    "invalid_sql": 2
+  },
+  "by_language": {
+    "en": {
+      "n": 50,
+      "strict": 9,
+      "tolerant": 14
+    },
+    "ar": {
+      "n": 50,
+      "strict": 3,
+      "tolerant": 8
+    }
+  }
+}

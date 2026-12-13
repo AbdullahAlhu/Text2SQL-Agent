@@ -1,0 +1,12 @@
+torch==2.14.1+cu130
+transformers==5.25.1
+datasets==5.2.0
+accelerate==1.16.0
+peft==0.22.0
+bitsandbytes==0.50.2
+trl==1.19.0
+sentencepiece==0.2.3
+pandas==3.1.2
+openpyxl==3.1.5
+sqlglot==30.37.0
+bottleneck==1.6.1

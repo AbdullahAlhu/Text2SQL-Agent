@@ -1,0 +1,40 @@
+{
+  "created_at_utc": "2026-12-05T16:50:02.679084+00:00",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": null,
+  "evaluation_mode": "base_model_only",
+  "runtime_gpu": "Tesla T4",
+  "validation": {
+    "split": "validation",
+    "examples": 7747,
+    "valid_sql": 7701,
+    "valid_sql_rate": 0.994062217632632,
+    "exact_match": 309,
+    "exact_match_rate": 0.039886407641667745,
+    "languages": {
+      "unspecified": 7747
+    }
+  },
+  "golden": {
+    "split": "golden",
+    "examples": 100,
+    "valid_sql": 100,
+    "valid_sql_rate": 1.0,
+    "exact_match": 0,
+    "exact_match_rate": 0.0,
+    "languages": {
+      "en": 50,
+      "ar": 50
+    },
+    "execution_attempts": 100,
+    "execution_matches": 30,
+    "execution_accuracy": 0.3,
+    "execution_errors": 70
+  },
+  "elapsed_seconds": 7564.73,
+  "golden_set_policy": "held out from adapter training; evaluated only after adapter training",
+  "limitations": [
+    "Execution accuracy applies only to golden examples with stored expected results.",
+    "SQL exact match is strict after SQLite-dialect formatting; semantically equivalent SQL may differ."
+  ]
+}

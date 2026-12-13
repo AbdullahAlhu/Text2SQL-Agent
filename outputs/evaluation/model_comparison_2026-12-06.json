@@ -1,0 +1,58 @@
+{
+  "created_at_local_date": "2026-12-06",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "base_report": "evaluation_summary_20261205T165002Z.json",
+  "adapter_report": "evaluation_summary_20261205T210635Z.json",
+  "runtime_gpu": "Tesla T4",
+  "validation": {
+    "examples": 7747,
+    "base": {
+      "valid_sql": 7701,
+      "valid_sql_rate": 0.994062217632632,
+      "exact_match": 309,
+      "exact_match_rate": 0.039886407641667745
+    },
+    "adapter": {
+      "valid_sql": 7728,
+      "valid_sql_rate": 0.9975474377178263,
+      "exact_match": 5462,
+      "exact_match_rate": 0.7050471150122628
+    },
+    "adapter_minus_base_percentage_points": {
+      "valid_sql_rate": 0.348522008519436,
+      "exact_match_rate": 66.51607073705951
+    }
+  },
+  "golden": {
+    "examples": 100,
+    "languages": {
+      "en": 50,
+      "ar": 50
+    },
+    "base": {
+      "valid_sql": 100,
+      "valid_sql_rate": 1.0,
+      "execution_matches": 30,
+      "execution_accuracy": 0.3,
+      "exact_match": 0
+    },
+    "adapter": {
+      "valid_sql": 99,
+      "valid_sql_rate": 0.99,
+      "execution_matches": 13,
+      "execution_accuracy": 0.13,
+      "exact_match": 0
+    },
+    "adapter_minus_base_percentage_points": {
+      "valid_sql_rate": -1.0,
+      "execution_accuracy": -17.0
+    }
+  },
+  "golden_set_policy": "held out from adapter training; evaluated only after adapter training",
+  "interpretation": "Adapter improves validation exact match substantially but has lower execution accuracy on the held-out HR golden set. Keep the golden set closed for future tuning.",
+  "limitations": [
+    "Validation exact match is strict text match and is not semantic execution accuracy.",
+    "Golden execution accuracy reflects only the 100 examples and their stored expected results.",
+    "Per-language golden metrics and prediction-level paired analysis were not supplied in the completed run summary."
+  ]
+}

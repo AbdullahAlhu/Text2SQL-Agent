@@ -1,0 +1,15 @@
+{
+  "created_at_utc": "2026-12-08T10:49:41.830885+00:00",
+  "split": "source_val",
+  "tag": "v1_model",
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": "models/phase03_qlora_qwen25_1_5b/final_adapter",
+  "mode": "model",
+  "beams": 1,
+  "examples": 500,
+  "elapsed_seconds": 66.2,
+  "mean_latency_seconds": 0.132,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "valid_sql_rate": 0.998,
+  "exact_match_rate": 0.718
+}

@@ -1,0 +1,36 @@
+{
+  "created_at_utc": "2026-12-08T10:40:38.703635+00:00",
+  "split": "synthetic_val",
+  "tag": "base_system_k4",
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": null,
+  "mode": "system",
+  "beams": 4,
+  "examples": 251,
+  "elapsed_seconds": 214.5,
+  "mean_latency_seconds": 0.853,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "strict_execution_accuracy": 0.3187250996015936,
+  "tolerant_execution_accuracy": 0.5816733067729084,
+  "executable_rate": 0.900398406374502,
+  "labels": {
+    "correct": 80,
+    "column_choice_only": 66,
+    "wrong_logic": 47,
+    "unnecessary_join": 32,
+    "execution_error": 25,
+    "arabic_literal_not_mapped": 1
+  },
+  "by_language": {
+    "ar": {
+      "n": 124,
+      "strict": 37,
+      "tolerant": 65
+    },
+    "en": {
+      "n": 127,
+      "strict": 43,
+      "tolerant": 81
+    }
+  }
+}

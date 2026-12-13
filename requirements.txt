@@ -1,0 +1,14 @@
+# Install PyTorch first with the CUDA build that matches your driver, e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu130
+transformers==5.25.1
+peft==0.22.0
+bitsandbytes==0.50.2
+accelerate==1.16.0
+trl==1.19.0
+datasets==5.2.0
+sqlglot==30.37.0
+streamlit>=1.40,<2
+pandas>=2.2,<3.2
+openpyxl>=3.1,<4
+sentencepiece==0.2.3
+matplotlib>=3.8
